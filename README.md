@@ -22,22 +22,3 @@ problem, the research, the design decisions and the usability heuristics behind 
 
 Plus an about page, a contact form, and a short list of other coursework.
 
-## How it's built
-
-React 19 and Vite 8, with `react-router` for the routes. No UI framework and no CSS
-library: the styling is one hand-written stylesheet with custom properties.
-
-```
-src/
-  main.jsx              mounts React, sets the router basename
-  App.jsx               routes, plus redirects for the old .html URLs
-  pages/                Home, Work, CaseStudy, About, Contact, NotFound
-  components/           layout, header, cards, the case study overlay
-  data/                 projects.js, caseStudies.js, about.js
-  styles.css            every style, design tokens at the top
-  useReveal.js          scroll-triggered reveals
-  useScrollToTop.js     scroll behaviour between routes
-  usePageTitle.js       per-route document title
-  siteUrl.js            base-path helper
-```
-
